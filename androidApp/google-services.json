@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "565479878221",
+    "project_id": "medical-in-take-app",
+    "storage_bucket": "medical-in-take-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:565479878221:android:35b0a5f98eb08bfda67604",
+        "android_client_info": {
+          "package_name": "com.rng.securemedicalintakeapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSEjzqNtV5dDLZl74-4p3WdMzJL1Mcu7g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
