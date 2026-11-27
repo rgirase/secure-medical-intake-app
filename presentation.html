@@ -9,34 +9,40 @@
         body { background: #0F172A; color: #1E293B; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; padding: 20px; }
 
         /* Material 3 Slide Container */
-        .slide-container { width: 100%; max-width: 1000px; background: #FFFFFF; border-radius: 20px; border: 1px solid #E2E8F0; box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.25); padding: 36px; display: none; flex-direction: column; justify-content: space-between; min-height: 600px; }
+        .slide-container { width: 100%; max-width: 1000px; background: #FFFFFF; border-radius: 20px; border: 1px solid #E2E8F0; box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.25); padding: 32px; display: none; flex-direction: column; justify-content: space-between; min-height: 600px; }
         .slide-container.active { display: flex; }
 
         body.is-fullscreen { padding: 0; background: #0F172A; }
-        body.is-fullscreen .slide-container { max-width: 100vw; height: calc(100vh - 85px); border-radius: 0; border: none; padding: 32px 60px; justify-content: flex-start; gap: 16px; overflow-y: auto; }
+        body.is-fullscreen .slide-container { max-width: 100vw; height: calc(100vh - 85px); border-radius: 0; border: none; padding: 24px 60px; justify-content: flex-start; gap: 16px; overflow-y: auto; }
 
         /* Material 3 Badges & Typography */
-        .badge { display: inline-flex; align-items: center; gap: 6px; background: #003366; color: white; padding: 6px 14px; border-radius: 20px; font-weight: 700; font-size: 11px; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 12px; width: fit-content; border: 1px solid #008080; }
+        .badge { display: inline-flex; align-items: center; gap: 6px; background: #003366; color: white; padding: 6px 14px; border-radius: 20px; font-weight: 700; font-size: 11px; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 10px; width: fit-content; border: 1px solid #008080; }
         .badge.green { background: #10B981; border: none; }
         .badge.amber { background: #F59E0B; border: none; }
 
-        h1 { font-size: 32px; font-weight: 800; color: #003366; line-height: 1.2; margin-bottom: 8px; }
-        h2 { font-size: 17px; font-weight: 700; color: #008080; margin-bottom: 16px; }
-        p { font-size: 15px; line-height: 1.6; color: #475569; margin-bottom: 14px; }
+        h1 { font-size: 30px; font-weight: 800; color: #003366; line-height: 1.2; margin-bottom: 6px; }
+        h2 { font-size: 16px; font-weight: 700; color: #008080; margin-bottom: 14px; }
+        p { font-size: 14px; line-height: 1.5; color: #475569; margin-bottom: 10px; }
 
         /* Material 3 Surface Cards */
-        .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 14px; }
-        .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
-        .card { background: #F8FAFC; border-radius: 12px; padding: 16px; border: 1px solid #E2E8F0; transition: transform 0.2s, box-shadow 0.2s; }
+        .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 10px; }
+        .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 10px; }
+        .card { background: #F8FAFC; border-radius: 12px; padding: 14px; border: 1px solid #E2E8F0; transition: transform 0.2s, box-shadow 0.2s; }
         .card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); }
-        .card h3 { font-size: 15px; color: #003366; margin-bottom: 6px; font-weight: 700; }
-        .card p { font-size: 13px; color: #64748B; margin: 0; }
+        .card h3 { font-size: 13px; color: #003366; margin-bottom: 4px; font-weight: 700; }
+        .card p { font-size: 12px; color: #64748B; margin: 0; }
 
-        /* Mobile App Demo Container */
-        .mobile-video-box { width: 100%; display: flex; justify-content: center; align-items: center; background: #0F172A; border-radius: 14px; border: 1px solid #00808044; padding: 12px; margin-top: 10px; flex: 0 0 auto; }
-        .mobile-video-box video { max-width: 100% !important; max-height: 44vh !important; width: auto !important; height: auto !important; object-fit: contain !important; border-radius: 10px; display: block; box-shadow: 0 4px 16px rgba(0,0,0,0.5); }
+        /* Landscape Video Container (Google Veo B-Roll) */
+        .video-box { width: 100%; display: flex; justify-content: center; align-items: center; background: #0F172A; border-radius: 12px; border: 1px solid #CBD5E1; padding: 6px; margin-top: 10px; flex: 0 0 auto; }
+        .video-box video { max-width: 100% !important; max-height: 38vh !important; width: auto !important; height: auto !important; object-fit: contain !important; border-radius: 8px; display: block; }
 
-        /* Material 3 Integrated Presenter Toolbar */
+        /* Dual-Platform Mobile Video Grid */
+        .dual-video-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; width: 100%; margin-top: 8px; }
+        .mobile-video-box { width: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; background: #0F172A; border-radius: 12px; border: 1px solid #00808044; padding: 10px; flex: 0 0 auto; }
+        .mobile-video-box video { max-width: 100% !important; max-height: 42vh !important; width: auto !important; height: auto !important; object-fit: contain !important; border-radius: 8px; display: block; box-shadow: 0 4px 16px rgba(0,0,0,0.5); }
+        .platform-tag { font-size: 11px; font-weight: 800; text-transform: uppercase; color: #38BDF8; margin-bottom: 6px; letter-spacing: 0.5px; }
+
+        /* Material 3 Integrated Presenter Toolbar with Digital Timer */
         .material-toolbar { width: 100%; max-width: 1000px; background: #003366; border-radius: 16px; padding: 10px 20px; display: flex; justify-content: space-between; align-items: center; margin-top: 14px; border: 1px solid #008080; box-shadow: 0 8px 20px rgba(0, 51, 102, 0.4); }
         body.is-fullscreen .material-toolbar { max-width: 100vw; border-radius: 0; margin-top: 0; padding: 10px 60px; position: fixed; bottom: 0; left: 0; right: 0; z-index: 100; }
 
@@ -62,24 +68,22 @@
     <!-- Native Hidden Audio Player -->
     <audio id="narrationAudio">
         <source src="presentation_voiceover.mp3" type="audio/mpeg">
+        <source src="presentation_voiceover.m4a" type="audio/mp4">
     </audio>
 
-    <!-- Slide 1: Title & The Healthcare Problem -->
+    <!-- Slide 1: Title & The Healthcare Problem (With Google Veo Clip 1 B-Roll) -->
     <div class="slide-container active" id="slide-1">
         <div>
             <div class="badge amber">🛡️ Healthcare Privacy Challenge</div>
             <h1>eCaring NanoTriage</h1>
             <h2>Secure Hybrid-AI Medical Intake System (Android & iOS)</h2>
             <p>Healthcare AI faces a major bottleneck: <strong>Patient Data Privacy (PHI / HIPAA Compliance)</strong>. Sending raw patient symptoms containing names, dates of birth, or phone numbers to cloud AI APIs creates severe data egress violations.</p>
-            <div class="grid">
-                <div class="card" style="border-left: 4px solid #EF4444;">
-                    <h3>❌ Unprotected Cloud APIs</h3>
-                    <p>Transmits raw patient identifiers over public endpoints, violating HIPAA privacy mandates.</p>
-                </div>
-                <div class="card" style="border-left: 4px solid #10B981;">
-                    <h3>✅ NanoTriage Edge Solution</h3>
-                    <p>Zero-Egress local PII stripping on-device via Gemini Nano before any cloud sync.</p>
-                </div>
+
+            <!-- Google Veo B-Roll Clip 1 -->
+            <div class="video-box">
+                <video id="veo1Video" autoplay loop muted playsinline style="max-height: 220px; object-fit: contain;">
+                    <source src="clip1.mp4" type="video/mp4">
+                </video>
             </div>
         </div>
     </div>
@@ -92,12 +96,12 @@
             <h2>Kotlin Multiplatform Dual Target (Gemini Nano & Apple Neural Engine)</h2>
             <div class="grid">
                 <div class="card">
-                    <h3>1. Firebase AI Logic</h3>
-                    <p>Hybrid Gemini Nano on-device (<code>PREFER_ON_DEVICE</code>) & cloud fallback routing.</p>
+                    <h3>1. Firebase AI Logic (Android & iOS)</h3>
+                    <p>On-device Gemini Nano (Android) & Apple Neural Engine (iOS) via <code>PREFER_ON_DEVICE</code>.</p>
                 </div>
                 <div class="card">
-                    <h3>2. Firebase App Check</h3>
-                    <p>Cryptographic attestation (Play Integrity on Android / App Attest on iOS).</p>
+                    <h3>2. Firebase App Check (Play Integrity & App Attest)</h3>
+                    <p>Play Integrity on Android & Apple App Attest on iOS for attested cloud fallbacks.</p>
                 </div>
                 <div class="card">
                     <h3>3. Firebase Firestore</h3>
@@ -147,22 +151,40 @@
                     <p>Hands-Free paramedic dictation with <code>RECORD_AUDIO</code> permission.</p>
                 </div>
             </div>
+
+            <!-- Google Veo B-Roll Clip 2 -->
+            <div class="video-box" style="margin-top: 10px;">
+                <video id="veo2Video" autoplay loop muted playsinline style="max-height: 110px; object-fit: contain;">
+                    <source src="clip2.mp4" type="video/mp4">
+                </video>
+            </div>
         </div>
     </div>
 
-    <!-- Slide 4: Live Mobile App Demonstration -->
+    <!-- Slide 4: Dual-Platform KMP Mobile App Demonstration (Android + iOS Side-by-Side) -->
     <div class="slide-container" id="slide-4">
         <div>
-            <div class="badge green">📱 Live Mobile Application Demonstration</div>
-            <h1>On-Device Execution & Telemetry</h1>
-            <h2>Demonstrating Scenarios 1 to 5 with Full Card Scrolling</h2>
+            <div class="badge green">📱 Dual-Platform KMP Execution (Android & iOS)</div>
+            <h1>Cross-Platform AI Execution & Telemetry</h1>
+            <h2>Demonstrating On-Device Triage across Android and iOS Targets</h2>
 
-            <!-- Mobile App Screen Recording -->
-            <div class="mobile-video-box">
-                <video id="demoVideo" controls poster="">
-                    <source src="nanotriage_demo.mp4" type="video/mp4">
-                    Your browser does not support the video tag.
-                </video>
+            <!-- Side-by-Side Dual Platform Video Grid -->
+            <div class="dual-video-grid">
+                <div class="mobile-video-box">
+                    <span class="platform-tag">🤖 Android Target (Gemini Nano & Play Integrity)</span>
+                    <video id="demoVideo" controls poster="">
+                        <source src="nanotriage_demo.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <div class="mobile-video-box">
+                    <span class="platform-tag" style="color: #A7F3D0;">🍎 iOS Target (Apple Neural Engine & App Attest)</span>
+                    <video id="iosDemoVideo" controls autoplay loop muted playsinline>
+                        <source src="nanotriage_ios_demo.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
             </div>
         </div>
     </div>
@@ -173,23 +195,22 @@
             <div class="badge green">✅ Verification & Open Source</div>
             <h1>Production Readiness & Compliance</h1>
             <h2>Certified Security, Testing & Open Source License</h2>
-            <div class="grid">
-                <div class="card" style="border-left: 4px solid #003366;">
+            <div class="grid" style="margin-bottom: 10px;">
+                <div class="card">
                     <h3>🛡️ Cryptographic Security Audit</h3>
                     <p>Zero PHI egress verified on-device with App Check Play Integrity & App Attest.</p>
                 </div>
-                <div class="card" style="border-left: 4px solid #10B981;">
+                <div class="card">
                     <h3>🧪 100% KMP Test Suite Coverage</h3>
                     <p>Automated integration tests (<code>NanoTriageEndToEndTest.kt</code>) confirming zero PII leakage.</p>
                 </div>
-                <div class="card" style="border-left: 4px solid #008080;">
-                    <h3>📄 Apache 2.0 Open Source License</h3>
-                    <p>Public open-source repository featuring root <code>LICENSE</code> file for global deployment.</p>
-                </div>
-                <div class="card" style="border-left: 4px solid #F59E0B;">
-                    <h3>🌍 Multi-Platform KMP Readiness</h3>
-                    <p>Native performance and unified UI rendering across Android and iOS.</p>
-                </div>
+            </div>
+
+            <!-- Google Veo B-Roll Clip 3 -->
+            <div class="video-box" style="margin-top: 6px;">
+                <video id="veo3Video" autoplay loop muted playsinline style="max-height: 180px; object-fit: contain;">
+                    <source src="clip3.mp4" type="video/mp4">
+                </video>
             </div>
         </div>
     </div>
@@ -220,6 +241,7 @@
         const totalSlides = 5;
         const audio = document.getElementById('narrationAudio');
         const demoVideo = document.getElementById('demoVideo');
+        const iosDemoVideo = document.getElementById('iosDemoVideo');
         const playBtnText = document.getElementById('playText');
         const playIcon = document.getElementById('playIcon');
         const progressFill = document.getElementById('audioProgress');
@@ -241,7 +263,7 @@
             } else {
                 audio.pause();
                 playIcon.innerText = "▶";
-                playText.innerText = "Pause Narration";
+                playText.innerText = "Play Narration";
             }
         }
 
@@ -280,9 +302,9 @@
             document.getElementById('nextBtn').disabled = (currentSlide === totalSlides);
             document.getElementById('slideNum').innerText = `Slide ${currentSlide} of ${totalSlides}`;
 
-            if (currentSlide === 4 && demoVideo) {
-                demoVideo.currentTime = 0;
-                demoVideo.play().catch(() => {});
+            if (currentSlide === 4) {
+                if (demoVideo) { demoVideo.currentTime = 0; demoVideo.play().catch(() => {}); }
+                if (iosDemoVideo) { iosDemoVideo.currentTime = 0; iosDemoVideo.play().catch(() => {}); }
             }
         }
 
