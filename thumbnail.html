@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NanoTriage YouTube Thumbnail (1280x720)</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+        body { width: 1280px; height: 720px; background: #0F172A; color: #FFFFFF; display: flex; align-items: center; justify-content: space-between; padding: 60px; overflow: hidden; position: relative; }
+
+        /* Background Accent Glows */
+        .bg-glow-1 { position: absolute; top: -100px; left: -100px; width: 500px; height: 500px; background: radial-gradient(circle, rgba(2, 132, 199, 0.3) 0%, rgba(0,0,0,0) 70%); z-index: 1; }
+        .bg-glow-2 { position: absolute; bottom: -100px; right: 200px; width: 600px; height: 600px; background: radial-gradient(circle, rgba(16, 185, 129, 0.25) 0%, rgba(0,0,0,0) 70%); z-index: 1; }
+
+        /* Left Info Column */
+        .info-col { width: 660px; z-index: 10; display: flex; flex-direction: column; gap: 18px; }
+
+        .badges-row { display: flex; gap: 12px; align-items: center; }
+        .badge { background: #003366; color: #FFFFFF; border: 2px solid #008080; padding: 8px 18px; border-radius: 30px; font-weight: 800; font-size: 15px; letter-spacing: 1px; text-transform: uppercase; box-shadow: 0 4px 12px rgba(0,0,0,0.4); }
+        .badge.green { background: #10B981; border: none; }
+        .badge.orange { background: #F97316; border: none; }
+
+        h1 { font-size: 64px; font-weight: 900; line-height: 1.1; color: #F8FAFC; text-shadow: 0 4px 12px rgba(0,0,0,0.6); }
+        h1 span { color: #38BDF8; }
+
+        .subtitle { font-size: 26px; font-weight: 700; color: #10B981; letter-spacing: 0.5px; }
+
+        .feature-pills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+        .pill { background: rgba(30, 41, 59, 0.9); border: 1px solid #334155; color: #94A3B8; padding: 8px 16px; border-radius: 12px; font-size: 15px; font-weight: 700; }
+        .pill strong { color: #F8FAFC; }
+
+        /* Right Phone Mockup Card */
+        .phone-card { width: 440px; background: #FFFFFF; border-radius: 28px; border: 4px solid #008080; padding: 24px; color: #1E293B; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7); z-index: 10; display: flex; flex-direction: column; gap: 14px; }
+        .phone-header { display: flex; justify-content: space-between; align-items: center; }
+        .phone-title { font-size: 20px; font-weight: 800; color: #003366; }
+        .phone-badge { background: #10B981; color: white; padding: 4px 10px; border-radius: 12px; font-size: 11px; font-weight: 800; }
+
+        .urgency-box { background: #EF4444; color: white; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 4px; }
+        .urgency-title { font-size: 18px; font-weight: 900; }
+        .urgency-sub { font-size: 13px; font-weight: 700; opacity: 0.95; }
+
+        .telemetry-row { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+        .t-badge { background: #DCFCE7; color: #15803D; padding: 6px 12px; border-radius: 20px; }
+
+        .action-box { background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 10px; padding: 10px; font-size: 12px; font-weight: 700; color: #003366; }
+    </style>
+</head>
+<body>
+
+    <div class="bg-glow-1"></div>
+    <div class="bg-glow-2"></div>
+
+    <!-- Left Column: Title & Tech Badges -->
+    <div class="info-col">
+        <div class="badges-row">
+            <div class="badge orange">🔥 Firebase AI Logic</div>
+            <div class="badge green">⚡ Gemini Nano</div>
+        </div>
+
+        <h1>eCaring <span>NanoTriage</span></h1>
+        <div class="subtitle">🔒 Zero-Egress Hybrid AI Medical Intake</div>
+
+        <div class="feature-pills">
+            <div class="pill"><strong>12ms</strong> On-Device Triage</div>
+            <div class="pill"><strong>100% PII</strong> Local Redaction</div>
+            <div class="pill"><strong>App Check</strong> Play Integrity</div>
+            <div class="pill"><strong>Android & iOS</strong> KMP</div>
+        </div>
+    </div>
+
+    <!-- Right Column: Product UI Card Mockup -->
+    <div class="phone-card">
+        <div class="phone-header">
+            <div class="phone-title">🛡️ eCaring NanoTriage</div>
+            <div class="phone-badge">Play Integrity</div>
+        </div>
+
+        <div class="urgency-box">
+            <div class="urgency-title">⚠️ HIGH URGENCY</div>
+            <div class="urgency-sub">Classification: ESI 3 (Urgent)</div>
+        </div>
+
+        <div class="telemetry-row">
+            <div class="t-badge">🔒 3 PII fields stripped</div>
+            <div class="t-badge">⚡ On-Device • 12ms</div>
+        </div>
+
+        <div class="action-box">
+            📋 Staff Physician Action: Urgent Multi-Resource Clinical Evaluation
+        </div>
+    </div>
+
+</body>
+</html>
