@@ -81,4 +81,13 @@ val response = generativeModel.generateContent("Patient symptom report: $rawText
 ---
 
 ## What's next for NanoTriage: Secure Hybrid AI Intake
-I plan to integrate NanoTriage with hospital Electronic Health Record (EHR) standards such as **HL7 FHIR** and **Epic/Cerner APIs**, bringing secure, Zero-Egress AI triage to emergency departments globally.
+Looking ahead, I would love to explore and plan the next phase of development for NanoTriage:
+
+1. **Clinical Simulation & Accuracy Validation:**  
+   Collaborating with medical research labs to evaluate on-device Gemini Nano triage ratings against anonymized, ground-truth emergency department datasets to measure diagnostic precision.
+
+2. **HL7 FHIR Interoperability:**  
+   Planning a 1-click **HL7 FHIR JSON Export** feature so paramedics and triage nurses can easily export standardized, privacy-compliant triage resources into existing health record systems.
+
+3. **Vital Sign & Medical IoT Integration:**  
+   Connecting live Bluetooth vital sign sensors (heart rate, SpO2, blood pressure) directly into the local on-device inference engine for real-time objective risk scoring.

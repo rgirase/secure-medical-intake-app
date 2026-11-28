@@ -97,6 +97,14 @@ Healthcare AI faces a major bottleneck: **Patient Data Privacy (PHI / HIPAA comp
 
 ---
 
+## 🔮 Future Roadmap (What's Next)
+
+1. **Clinical Simulation & Accuracy Validation:** Collaborating with medical research labs to evaluate on-device Gemini Nano triage ratings against anonymized, ground-truth emergency department datasets.
+2. **HL7 FHIR Interoperability:** Planning a 1-click **HL7 FHIR JSON Export** feature so paramedics and triage nurses can easily export standardized, privacy-compliant triage resources into existing health record systems.
+3. **Vital Sign & Medical IoT Integration:** Connecting live Bluetooth vital sign sensors (heart rate, SpO2, blood pressure) directly into the local on-device inference engine for real-time objective risk scoring.
+
+---
+
 ## 🎥 Video & Presentation Media
 
 * **Live Interactive Slide Deck:** [presentation.html](./presentation.html)
@@ -128,11 +136,6 @@ SecureMedicalIntakeapp/
 ├── demo_script.sh                     # Master Recording Automation Shell Script
 └── LICENSE                            # Apache 2.0 Open Source License
 ```
-
-### Build Commands
-
-* **Assemble Android App:** `./gradlew :androidApp:assembleDebug`
-* **Run Host Unit Tests:** `./gradlew :shared:testAndroidHostTest`
 
 ---
 
