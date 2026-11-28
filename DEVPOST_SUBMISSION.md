@@ -1,11 +1,11 @@
-# 🏥 eCaring NanoTriage — Devpost Submission Story
+# 🏥 eCaring NanoTriage — Devpost Submission Story (Solo Build)
 
 ## Inspiration
 In emergency departments and remote medical clinics worldwide, speed and privacy are matters of life and death. Every day, triage nurses and paramedics process millions of patient symptom intake reports. However, using modern cloud AI models in healthcare presents a massive dilemma: **Patient Data Privacy (PHI / HIPAA Compliance)**.
 
 Transmitting unencrypted patient symptoms containing personally identifiable information (PII)—such as names, dates of birth, phone numbers, or Social Security Numbers—over public cloud endpoints creates severe data egress risks and regulatory violations.
 
-We built **NanoTriage** to solve this bottleneck. Our vision was clear: _Bring production-grade Edge AI directly to medical triage, ensuring Zero-Egress for raw PHI while maintaining the power of cloud AI when needed._
+I built **NanoTriage** solo to solve this bottleneck. My vision was clear: _Bring production-grade Edge AI directly to medical triage, ensuring Zero-Egress for raw PHI while maintaining the power of cloud AI when needed._
 
 ---
 
@@ -23,7 +23,7 @@ To guarantee optimal hybrid AI routing, NanoTriage employs a deterministic conte
 
 $$R(T) = \begin{cases} \text{PREFER\_ON\_DEVICE} & \text{if } L(T) \le \tau_{\text{config}} \\ \text{CLOUD\_FALLBACK} & \text{if } L(T) > \tau_{\text{config}} \end{cases}$$
 
-For Zero-Egress PHI privacy verification, we measure the Information Entropy Reduction \( \Delta \mathcal{H} \) between the raw patient input \( X_{\text{raw}} \) and the redacted payload \( Y_{\text{redacted}} \):
+For Zero-Egress PHI privacy verification, I measure the Information Entropy Reduction \( \Delta \mathcal{H} \) between the raw patient input \( X_{\text{raw}} \) and the redacted payload \( Y_{\text{redacted}} \):
 
 $$\Delta \mathcal{H} = \mathcal{H}(X_{\text{raw}}) - \mathcal{H}(Y_{\text{redacted}})$$
 
@@ -33,8 +33,8 @@ $$\Delta t_{\text{local}} = t_{\text{end}} - t_{\text{start}} \approx 12\text{ms
 
 ---
 
-## How we built it
-We built NanoTriage 100% ground-up during the submission period using **Kotlin Multiplatform (KMP)** and **Compose Multiplatform** for a unified native codebase across Android and iOS.
+## How I built it
+I built NanoTriage 100% solo ground-up during the submission period using **Kotlin Multiplatform (KMP)** and **Compose Multiplatform** for a unified native codebase across Android and iOS.
 
 ### 5 Integrated Firebase SDKs:
 - **Firebase AI Logic:** Manages hybrid routing (`PREFER_ON_DEVICE`) with Gemini Nano on Android and Apple Neural Engine on iOS.
@@ -58,22 +58,22 @@ val response = generativeModel.generateContent("Patient symptom report: $rawText
 
 ---
 
-## Challenges we ran into
-1. **Cross-Platform Threading & Coroutine Safety:** Kotlin/Native on Apple Darwin targets enforced strict thread boundaries. Using `Dispatchers.IO` caused fatal crashes on iOS threads. We solved this by refactoring shared coroutines to use `Dispatchers.Default` and defensive `withTimeoutOrNull(1500L)` guards.
-2. **On-Device Inference Timeouts:** To prevent the UI loader from hanging during slow network or hardware states, we wrapped all Firebase Auth, App Check, and Gemini Nano inference blocks in strict 1.5s/4.0s timeouts, ensuring instant fallback to local extraction.
+## Challenges I ran into
+1. **Cross-Platform Threading & Coroutine Safety:** Kotlin/Native on Apple Darwin targets enforced strict thread boundaries. Using `Dispatchers.IO` caused fatal crashes on iOS threads. I solved this by refactoring shared coroutines to use `Dispatchers.Default` and defensive `withTimeoutOrNull(1500L)` guards.
+2. **On-Device Inference Timeouts:** To prevent the UI loader from hanging during slow network or hardware states, I wrapped all Firebase Auth, App Check, and Gemini Nano inference blocks in strict 1.5s/4.0s timeouts, ensuring instant fallback to local extraction.
 3. **iOS C-Interop Linker Symbols:** Linking GitLive KMP Firebase libraries into Xcode required configuring native iOS Firebase Swift Packages (`FirebaseAuth`, `FirebaseFirestore`, `FirebaseRemoteConfig`) and initializing `FirebaseApp.configure()` in `iOSApp.swift`.
 
 ---
 
-## Accomplishments that we're proud of
+## Accomplishments that I'm proud of
 - **100% Zero Raw PHI Data Egress:** Successfully redacting sensitive PII (Names, Dates of Birth, Phone Numbers) locally on-device in 12ms before any cloud network call.
-- **True Cross-Platform KMP Delivery:** Building a single, unified Kotlin Multiplatform codebase that compiles and executes natively on both Android and iOS targets.
+- **True Cross-Platform KMP Delivery:** Building a single, unified Kotlin Multiplatform codebase solo that compiles and executes natively on both Android and iOS targets.
 - **Robust Offline Emergency Mode:** Engineering seamless local queuing that preserves intake records during network outages and automatically syncs to Firestore upon reconnection.
 - **Interactive Presentation & Telemetry Deck:** Creating an auto-synchronized Material 3 presentation deck hosted live via GitHub Pages.
 
 ---
 
-## What we learned
+## What I learned
 - How to harness **Firebase AI Logic** to build production-grade, privacy-first Edge AI applications.
 - How to execute cryptographically attested Cloud Fallbacks using **Firebase App Check** with Play Integrity and App Attest.
 - How to manage cross-platform state, offline queuing, and Material 3 UI rendering seamlessly across Android and iOS using **Kotlin Multiplatform**.
@@ -81,4 +81,4 @@ val response = generativeModel.generateContent("Patient symptom report: $rawText
 ---
 
 ## What's next for NanoTriage: Secure Hybrid AI Intake
-We plan to integrate NanoTriage with hospital Electronic Health Record (EHR) standards such as **HL7 FHIR** and **Epic/Cerner APIs**, bringing secure, Zero-Egress AI triage to emergency departments globally.
+I plan to integrate NanoTriage with hospital Electronic Health Record (EHR) standards such as **HL7 FHIR** and **Epic/Cerner APIs**, bringing secure, Zero-Egress AI triage to emergency departments globally.

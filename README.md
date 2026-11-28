@@ -4,10 +4,11 @@
 [![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin-Multiplatform-purple.svg)](https://kotlinlang.org/docs/multiplatform.html)
 [![Compose Multiplatform](https://img.shields.io/badge/Compose-Multiplatform-blue.svg)](https://www.jetbrains.com/lp/compose-multiplatform/)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-[![GitHub Pages](https://img.shields.io/badge/Live%20Presentation-GitHub%20Pages-green.svg)](https://rgirase.github.io/secure-medical-intake-app/presentation.html)
+[![Solo Build](https://img.shields.io/badge/Build-100%25%20Solo-green.svg)](DEVPOST_SUBMISSION.md)
+[![GitHub Pages](https://img.shields.io/badge/Live%20Presentation-GitHub%20Pages-blue.svg)](https://rgirase.github.io/secure-medical-intake-app/)
 
-> **Firebase AI Logic Hackathon Submission**  
-> 🌐 **Live Interactive Presentation Deck:** [rgirase.github.io/secure-medical-intake-app/presentation.html](https://rgirase.github.io/secure-medical-intakeapp/presentation.html)  
+> **Firebase AI Logic Hackathon Submission (Solo Build)**  
+> 🌐 **Live Interactive Presentation Deck:** [rgirase.github.io/secure-medical-intake-app/](https://rgirase.github.io/secure-medical-intake-app/)  
 > 📲 **Download Standalone Android APK:** [`NanoTriage_Demo.apk`](./NanoTriage_Demo.apk) (`48.9 MB`)
 
 ---
@@ -16,7 +17,7 @@
 
 Healthcare AI faces a major bottleneck: **Patient Data Privacy (PHI / HIPAA compliance)**. Sending raw patient symptoms containing personally identifiable information (Names, Dates of Birth, Phone Numbers, SSNs) directly to cloud AI APIs creates severe data egress and regulatory violations.
 
-**NanoTriage** solves this using a **Zero-Egress Hybrid AI Architecture**:
+**NanoTriage** was built 100% solo to solve this using a **Zero-Egress Hybrid AI Architecture**:
 1. **On-Device Local AI (`PREFER_ON_DEVICE`):** When a patient or paramedic inputs raw symptoms, **Gemini Nano** processes the text locally on-device. It extracts structured clinical data (Hospital ESI triage level, symptoms, duration, pain scale, home medications, allergies) and redacts identifying narratives in 12ms.
 2. **App Check Secured Cloud Fallback:** If a patient provides a dense, 600+ word longitudinal medical history exceeding local context windows, Firebase AI Logic routes the request to cloud Gemini. This fallback is cryptographically attested by **Firebase App Check** (Play Integrity on Android / App Attest on iOS).
 3. **Secure Firestore Sync:** Only the final anonymized JSON record is synced to **Firebase Firestore** for physician review.
@@ -121,6 +122,7 @@ SecureMedicalIntakeapp/
 │   │       └── ui/TriageScreen.kt     # Material 3 Clinical Triage Card UI
 │   ├── src/androidMain/               # Android actual implementations (Gemini Nano & Play Integrity)
 │   └── src/iosMain/                   # iOS actual implementations (Neural Engine & App Attest)
+├── DEVPOST_SUBMISSION.md              # Solo Developer Hackathon Submission Story
 ├── presentation.html                  # Interactive Presentation Deck with Digital Timer
 ├── NanoTriage_Demo.apk                # Downloadable Standalone Android APK (48.9 MB)
 ├── demo_script.sh                     # Master Recording Automation Shell Script
@@ -131,6 +133,11 @@ SecureMedicalIntakeapp/
 
 * **Assemble Android App:** `./gradlew :androidApp:assembleDebug`
 * **Run Host Unit Tests:** `./gradlew :shared:testAndroidHostTest`
+
+---
+
+## 👤 Solo Developer Attribution
+This project was designed, engineered, and built 100% solo by Rahul Girase during the official competition window.
 
 ---
 
